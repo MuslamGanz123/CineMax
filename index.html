@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMax - Temukan Film Terbaik</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <span>CineMax</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link active">Beranda</a></li>
+                    <li><a href="#" class="nav-link">Film</a></li>
+                    <li><a href="#" class="nav-link">Seri TV</a></li>
+                    <li><a href="#" class="nav-link">Trending</a></li>
+                    <li><a href="#" class="nav-link">Koleksi</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Jelajahi Dunia Film Tanpa Batas</h1>
+            <p class="hero-subtitle">Temukan film terbaik, rating tertinggi, dan rekomendasi personal untuk pengalaman menonton yang tak terlupakan.</p>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Cari film, aktor, atau genre...">
+                <button id="searchButton"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Featured Movies -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Film Unggulan</h2>
+                <a href="#" class="view-all">Lihat Semua</a>
+            </div>
+            <div class="movies-grid" id="featuredMovies">
+                <!-- Featured movies will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Popular Movies -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Populer Saat Ini</h2>
+                <a href="#" class="view-all">Lihat Semua</a>
+            </div>
+            <div class="movies-grid" id="popularMovies">
+                <!-- Popular movies will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Top Rated Movies -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Rating Tertinggi</h2>
+                <a href="#" class="view-all">Lihat Semua</a>
+            </div>
+            <div class="movies-grid" id="topRatedMovies">
+                <!-- Top rated movies will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Upcoming Movies -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Segera Tayang</h2>
+                <a href="#" class="view-all">Lihat Semua</a>
+            </div>
+            <div class="movies-grid" id="upcomingMovies">
+                <!-- Upcoming movies will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Movie Detail Modal -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Movie details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>CineMax</h3>
+                <p>Platform terbaik untuk menemukan dan mengeksplorasi film-film terbaru dan klasik dari seluruh dunia.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Tautan Cepat</h3>
+                <ul>
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#">Film</a></li>
+                    <li><a href="#">Seri TV</a></li>
+                    <li><a href="#">Trending</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Ikuti Kami</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CineMax. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
